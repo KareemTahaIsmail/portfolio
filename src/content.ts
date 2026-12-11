@@ -10,7 +10,7 @@ export const profile = {
   name: "Kareem Ismail",
   // One line under the name
   intro:
-    "Full-Stack Engineer by trade, game developer by habit, musician whenever no one's watching.",
+    "Senior Full-Stack Engineer by trade, game developer by habit, musician whenever no one's watching.",
   email: "KareemTahaIsmail@gmail.com",
   linkedIn: "https://www.linkedin.com/in/kareem-ismail-742947197/",
   gitHub: "https://github.com/Kareemtahaismail",
@@ -36,12 +36,13 @@ export interface Job {
 
 export const experience: Job[] = [
   {
-    role: "Full-Stack Engineer",
+    role: "Senior Engineer",
+    roles: [{ title: "Senior Engineer" }, { title: "Full-Stack Engineer" }],
     company: "Red Ventures",
     url: "https://www.redventures.com/",
     logo: RVLogo,
     dates: "2024 — Present",
-    tagline: "Both ends of the wire: the services that feed the apps, and the apps themselves.",
+    tagline: "Led the AllConnect partner expansion that put Spectrum in AT&T call centers, across 3 teams and ahead of schedule.",
     stack: ["TypeScript", "Vue", "Nuxt", "Stencil.js", "NestJS"],
   },
   {
